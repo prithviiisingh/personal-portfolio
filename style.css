@@ -1,4 +1,9 @@
 
+/* =========================
+   PRITHIVI SINGH PORTFOLIO
+   PREMIUM DARK THEME
+========================= */
+
 * {
   margin: 0;
   padding: 0;
@@ -14,6 +19,39 @@ body {
   background: #080b14;
   color: #f1f5f9;
   line-height: 1.6;
+  margin: 12px;
+  min-height: calc(100vh - 24px);
+  border: 1px solid #8b5cf6;
+  border-radius: 14px;
+  position: relative;
+}
+
+/* Website Frame */
+
+body::before {
+  content: "PRITHIVI.SINGH";
+  position: fixed;
+  top: 3px;
+  left: 28px;
+  background: #080b14;
+  color: #a78bfa;
+  padding: 3px 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  z-index: 999;
+}
+
+body::after {
+  content: "© 2026 • PORTFOLIO";
+  position: fixed;
+  bottom: 3px;
+  right: 28px;
+  background: #080b14;
+  color: #a78bfa;
+  padding: 3px 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  z-index: 999;
 }
 
 a {
@@ -27,12 +65,14 @@ a {
   margin: auto;
 }
 
+/* Navigation */
+
 header {
   padding: 22px 0;
   border-bottom: 1px solid #202638;
   position: sticky;
   top: 0;
-  background: rgba(8, 11, 20, 0.95);
+  background: rgba(8, 11, 20, 0.96);
   z-index: 100;
 }
 
@@ -57,6 +97,8 @@ nav ul {
 nav a:hover {
   color: #a78bfa;
 }
+
+/* Hero Section */
 
 .hero {
   min-height: 85vh;
@@ -88,6 +130,22 @@ nav a:hover {
   font-size: 13px;
 }
 
+/* Profile Photo */
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 3px solid #a78bfa;
+  display: block;
+  margin: 25px auto;
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.3);
+}
+
+/* Buttons */
+
 .btn {
   display: inline-block;
   margin-top: 25px;
@@ -104,6 +162,8 @@ nav a:hover {
   box-shadow: 0 8px 25px #6d28d955;
 }
 
+/* Sections */
+
 section {
   padding: 80px 0;
 }
@@ -116,6 +176,8 @@ section {
 .section-title span {
   color: #a78bfa;
 }
+
+/* Cards */
 
 .card {
   background: #111827;
@@ -136,6 +198,8 @@ section {
   margin-top: 10px;
 }
 
+/* Skills */
+
 .skills {
   display: flex;
   flex-wrap: wrap;
@@ -150,13 +214,16 @@ section {
   color: #c4b5fd;
 }
 
+/* Contact Form */
+
 form {
   display: grid;
   gap: 15px;
   max-width: 600px;
 }
 
-input, textarea {
+input,
+textarea {
   width: 100%;
   padding: 14px;
   background: #111827;
@@ -177,6 +244,8 @@ button {
   font: inherit;
 }
 
+/* Footer */
+
 footer {
   text-align: center;
   padding: 30px;
@@ -184,7 +253,27 @@ footer {
   color: #8993a8;
 }
 
+/* Scroll Animation */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile Responsive */
+
 @media (max-width: 650px) {
+
+  body {
+    margin: 7px;
+  }
+
   nav {
     flex-direction: column;
     gap: 15px;
@@ -200,7 +289,16 @@ footer {
     min-height: 70vh;
   }
 
+  .hero h1 {
+    font-size: 40px;
+  }
+
   section {
     padding: 55px 0;
+  }
+
+  .profile-img {
+    width: 150px;
+    height: 150px;
   }
 }
