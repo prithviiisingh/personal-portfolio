@@ -1,131 +1,163 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prithivi Singh - Personal Profile</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prithivi Singh - B.Tech Student, Developer and Tech Enthusiast">
+  <title>Prithivi Singh | Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Prithivi Singh</h1>
-        <p>Student | Future Developer | Tech Enthusiast</p>
-    </header>
+  <header class="navbar">
+    <a href="#home" class="logo">PS<span>.</span></a>
 
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#skills">My Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
 
-    <main>
+    <a href="#contact" class="nav-button">Let's Talk ↗</a>
+  </header>
 
-        <section id="home">
-            <h2>Welcome to My Profile</h2>
+  <main>
 
-            <img
-                <img
-    src="https://res.cloudinary.com/i3jkzdvt/image/upload/v1797527216/WhatsApp_Image_2026-12-17_at_10.32.21_PM.jpg"
-    alt="Prithivi Singh profile photo"
-    width="200"
->
-            >
+    <section class="hero" id="home">
+      <div class="hero-content" data-reveal>
+        <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
 
-            <p>
-                Hello! I am Prithivi Singh, a B.Tech student
-                at Parul University. I enjoy learning about
-                computers, programming and new technologies.
-                I am passionate about exploring the world
-                of technology and improving my skills.
-            </p>
-        </section>
+        <p class="availability">
+          <span></span> Open to learning opportunities
+        </p>
 
-        <section id="about">
-            <h2>About Me</h2>
+        <h1>Hey, I'm <span>Prithivi Singh.</span></h1>
 
-            <h3>Education</h3>
-            <p>
-                I am pursuing Bachelor of Technology
-                at Parul University. My expected
-                graduation year is 2027.
-            </p>
+        <h2>Student. <span>Future Developer.</span></h2>
 
-            <h3>My Interests</h3>
-            <ul>
-                <li>Python Programming</li>
-                <li>Artificial Intelligence</li>
-                <li>Web Development</li>
-                <li>Learning New Technologies</li>
-            </ul>
-        </section>
+        <p class="hero-description">
+          I love exploring technology, learning how things work
+          and building my skills one step at a time.
+          Currently pursuing B.Tech at Parul University.
+        </p>
 
-        <section id="skills">
-            <h2>My Skills</h2>
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-btn">Explore My Work ↗</a>
+          <a href="#about" class="secondary-btn">About Me</a>
+        </div>
 
-            <ul>
-                <li>HTML Basics</li>
-                <li>Python Basics</li>
-                <li>Web development</li>
-                <li>Problem Solving</li>
-                <li>Javascript</li>
-                <li>Object Oriented Programming (OOP)</li>
-                <li>Machine learning</li>
-                <li>Generative AI Development</li>
-        </ul>
-        </section>
+        <div class="social-links">
+          <a href="https://github.com/prithviiisingh" target="_blank">GitHub ↗</a>
+          <a href="https://linkedin.com/in/prithivi-singh-8a4a1b34b" target="_blank">LinkedIn ↗</a>
+        </div>
+      </div>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
+      <div class="hero-image" data-reveal>
+        <div class="image-glow"></div>
+        <img src="profile.jpg" alt="Prithivi Singh profile photo">
+        <div class="image-caption">Building my future, one line at a time.</div>
+      </div>
+    </section>
 
-            <form action="#" method="post">
+    <section class="about section" id="about" data-reveal>
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About <span>Me</span></h2>
 
-                <label for="name">Your Name:</label>
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Enter your name"
-                    required
-                >
+      <div class="about-card">
+        <p>
+          I'm Prithivi Singh, a B.Tech student at Parul University,
+          graduating in 2027.
+        </p>
+        <p>
+          I'm passionate about computers, programming and emerging
+          technologies. I enjoy learning new concepts, experimenting
+          with ideas and continuously improving my technical skills.
+        </p>
+        <p>
+          My current focus is strengthening my programming foundation
+          and gaining practical development experience.
+        </p>
+      </div>
 
-                <br><br>
+      <div class="education-card">
+        <span class="card-icon">🎓</span>
+        <div>
+          <h3>Bachelor of Technology</h3>
+          <p>Parul University</p>
+          <span>Expected Graduation: 2027</span>
+        </div>
+      </div>
+    </section>
 
-                <label for="email">Your Email:</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                >
+    <section class="section" id="skills" data-reveal>
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
 
-                <br><br>
+      <div class="skills-grid">
+        <div class="skill-card"><span>🌐</span><h3>HTML</h3><p>Web Structure</p></div>
+        <div class="skill-card"><span>🎨</span><h3>CSS</h3><p>Web Styling</p></div>
+        <div class="skill-card"><span>⚡</span><h3>JavaScript</h3><p>Learning</p></div>
+        <div class="skill-card"><span>🐍</span><h3>Python</h3><p>Basics</p></div>
+        <div class="skill-card"><span>🔧</span><h3>Git & GitHub</h3><p>Version Control</p></div>
+        <div class="skill-card"><span>💡</span><h3>Problem Solving</h3><p>Developing Skills</p></div>
+      </div>
+    </section>
 
-                <label for="message">Your Message:</label>
-                <textarea
-                    id="message"
-                    name="message"
-                    placeholder="Write your message"
-                    required
-                ></textarea>
+    <section class="section" id="projects" data-reveal>
+      <p class="eyebrow">THINGS I'M WORKING ON</p>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
 
-                <br><br>
+      <div class="projects-grid">
 
-                <button type="submit">Submit</button>
+        <article class="project-card">
+          <div class="project-number">01 / WEB DEVELOPMENT</div>
+          <div class="project-icon">💻</div>
+          <h3>Personal Portfolio</h3>
+          <p>A personal website showcasing my introduction, skills and development journey.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="https://github.com/prithviiisingh/personal-portfolio" target="_blank">View on GitHub ↗</a>
+        </article>
 
-            </form>
-        </section>
+        <article class="project-card">
+          <div class="project-number">02 / ACADEMIC PROJECT</div>
+          <div class="project-icon">📊</div>
+          <h3>Smart Attendance System</h3>
+          <p>An academic project idea focused on making attendance management smarter and more efficient.</p>
+          <div class="tags"><span>Learning</span><span>Development</span></div>
+          <span class="project-status">In Progress</span>
+        </article>
 
-    </main>
+      </div>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Prithivi Singh. All Rights Reserved.</p>
-    </footer>
+    <section class="contact-section" id="contact" data-reveal>
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Have an opportunity or an idea?</h2>
+      <h2 class="gradient-text">Let's make it happen.</h2>
+      <p>I'm always open to learning, collaboration and new opportunities.</p>
 
+      <a class="primary-btn" href="https://linkedin.com/in/prithivi-singh-8a4a1b34b" target="_blank">
+        Connect With Me ↗
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Prithivi Singh. Made with curiosity & code.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
